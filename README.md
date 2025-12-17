@@ -183,4 +183,3 @@ curl -X POST --location 'https://<YOUR_DEPLOYED_DOMAIN>/chat/completions' \
     ]
 }'
 ```
-
